@@ -1,0 +1,24 @@
+name: Segurança - Scanner SAST
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  analise-seguranca:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Baixar o código do repositório
+      uses: actions/checkout@v4
+
+    - name: Configurar Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.x'
+
+    - name: Rodar Motor SAST Customizado
+      run: |
+        python3 meu_sast.py codigo_vulneravel.py

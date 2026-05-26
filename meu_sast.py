@@ -29,6 +29,7 @@ def rodar_sast(arquivo_alvo):
         print("🏁 RELATÓRIO FINAL")
         if falhas > 0:
             print(f"❌ RESULTADO: Código VULNERÁVEL ({falhas} falhas).")
+            sys.exit(1)
         else:
             print("✅ RESULTADO: Nenhum problema crítico encontrado!")
         print("=" * 50)

@@ -52,6 +52,7 @@ Noções de SSL/TLS
 Conceito de falso positivo
 
 📂 Estrutura do Projeto
+
 desafio-sast/
 
 ├── .github/
@@ -59,6 +60,7 @@ desafio-sast/
 ├── README.md
 ├── codigo_vulneravel.py
 └── meu_sast.py
+
 🚧 Evolução
 
 Este projeto representa a primeira etapa da minha jornada em AppSec.
